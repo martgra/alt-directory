@@ -34,20 +34,20 @@
     ]
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.3.15",
-    "@eslint/js": "^9.38.0",
+    "@electric-sql/pglite": "^0.4.0",
+    "@eslint/js": "^10.0.1",
     "@secretlint/secretlint-rule-preset-recommend": "^11.2.5",
     "@tailwindcss/postcss": "^4.1.18",
     "@types/canvas-confetti": "^1.9.0",
-    "@types/node": "^24.9.1",
+    "@types/node": "^25.5.0",
     "@types/react": "^19.2.10",
     "@types/react-dom": "^19.2.3",
     "@typescript-eslint/eslint-plugin": "^8.46.2",
     "@typescript-eslint/parser": "^8.46.2",
-    "@vitejs/plugin-react": "^5.1.2",
+    "@vitejs/plugin-react": "^6.0.1",
     "autoprefixer": "^10.4.23",
     "drizzle-kit": "^0.31.8",
-    "eslint": "^9.38.0",
+    "eslint": "^10.0.3",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-simple-import-sort": "^12.1.0",
     "husky": "^9.1.7",
@@ -59,7 +59,7 @@
     "tailwindcss": "^4.1.18",
     "typescript": "^5.2.2",
     "typescript-eslint": "^8.46.2",
-    "vite": "^7.3.1"
+    "vite": "^8.0.0"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.0.2",
